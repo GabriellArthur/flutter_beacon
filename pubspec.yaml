@@ -1,4 +1,4 @@
-name: flutter_beacon
+name: flutter_beacon_widget_extension
 description: "Automatic E2E UI map for Flutter. Auto-detects interactive widgets with ValueKey and generates *.beacon.dart files so AI tools (Maestro + Claude) can write stable E2E flows."
 version: 0.1.0
 homepage: https://github.com/GabriellArthur/flutter_beacon

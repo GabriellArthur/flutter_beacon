@@ -1,4 +1,4 @@
-import 'package:flutter_beacon/flutter_beacon.dart';
+import 'package:flutter_beacon_widget_extension/flutter_beacon_widget_extension.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

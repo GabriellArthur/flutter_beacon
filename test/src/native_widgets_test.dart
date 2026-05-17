@@ -1,5 +1,5 @@
-import 'package:flutter_beacon/src/annotations.dart';
-import 'package:flutter_beacon/src/native_widgets.dart';
+import 'package:flutter_beacon_widget_extension/src/annotations.dart';
+import 'package:flutter_beacon_widget_extension/src/native_widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

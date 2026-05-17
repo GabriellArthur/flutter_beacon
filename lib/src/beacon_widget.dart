@@ -3,7 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'annotations.dart';
 
 /// Wraps any widget with a stable [ValueKey] so Maestro can find it,
-/// and provides semantic metadata that [flutter_beacon] builder picks up.
+/// and provides semantic metadata that [flutter_beacon_widget_extension] builder picks up.
 ///
 /// Use this for custom widgets that don't have a native interactive counterpart
 /// (e.g., custom tappable cards, animated containers, composite components).

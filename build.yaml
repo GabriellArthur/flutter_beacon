@@ -1,6 +1,6 @@
 builders:
-  flutter_beacon:
-    import: "package:flutter_beacon/builder.dart"
+  flutter_beacon_widget_extension:
+    import: "package:flutter_beacon_widget_extension/builder.dart"
     builder_factories:
       - beaconBuilder
     build_extensions:
