@@ -1,0 +1,25 @@
+name: flutter_beacon
+description: "Automatic E2E UI map for Flutter. Auto-detects interactive widgets with ValueKey and generates *.beacon.dart files so AI tools (Maestro + Claude) can write stable E2E flows."
+version: 0.1.0
+homepage: https://github.com/GabriellArthur/flutter_beacon
+repository: https://github.com/GabriellArthur/flutter_beacon
+issue_tracker: https://github.com/GabriellArthur/flutter_beacon/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  build: ">=2.0.0 <5.0.0"
+  source_gen: ">=1.0.0 <5.0.0"
+  analyzer: ">=5.0.0 <7.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ">=2.0.0 <3.0.0"
+  build_test: ">=2.0.0 <4.0.0"
+  test: ">=1.16.0 <2.0.0"
+  lints: ^4.0.0
